@@ -431,33 +431,6 @@ v2.0 reduced cancellations without changing fares, wait times or ratings, so the
 
 ---
 
-## Repository structure and file descriptions
-
-```
-ridenow-ab-testing/
-├── README.md
-├── requirements.txt
-├── ridenow_analysis.ipynb
-├── data/
-│   ├── ridenow_bookings_raw.csv
-│   ├── ridenow_bookings_clean.csv
-│   └── ridenow_bookings_features.csv
-├── images/
-└── ridenow_results_summary.csv
-```
-
-| File | Description |
-|---|---|
-| `ridenow_analysis.ipynb` | Full analysis notebook, from introduction to results summary |
-| `data/ridenow_bookings_raw.csv` | Raw synthetic dataset (6,045 rows, 14 columns) with deliberate data-quality problems |
-| `data/ridenow_bookings_clean.csv` | Cleaned dataset (6,000 rows) including the `distance_imputed` flag |
-| `data/ridenow_bookings_features.csv` | Cleaned dataset with engineered features (6,000 rows, 24 columns) |
-| `ridenow_results_summary.csv` | Table of all four hypothesis test results |
-| `images/` | Charts used in this README |
-| `requirements.txt` | Python libraries and versions used |
-
----
-
 ## Glossary
 
 | Term | Meaning |
