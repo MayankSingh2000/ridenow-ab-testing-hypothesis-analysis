@@ -1,0 +1,5 @@
+Hypothesis,Test,Statistic,p-value,Decision,Effect size,Business meaning
+"H1: cancellation, v1.0 vs v2.0 (A/B test)",Two-proportion z-test (one-sided),z = -5.47,2.2e-08,Reject H0,"-5.3 pp (95% CI -7.2 to -3.4), -27% relative",v2.0 cancels far less often
+"H2: rating, peak vs off-peak",Welch t-test,t = 13.20,1.97e-38,Reject H0,"0.31 points, d = 0.43 (small-medium)",Peak-hour trips are rated lower
+H3: payment type vs booking status,Chi-square,chi2 = 23.58,3.1e-05,Reject H0,V = 0.063 (small),Cash cancels most (20.3%)
+H4: fare per km by vehicle type,One-way ANOVA,F = 228.9,2.4e-140,Reject H0,eta squared = 0.106,Fare per km rises from Auto to SUV
